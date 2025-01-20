@@ -36,7 +36,7 @@
   }
 
   .jumbotron {
-    background-image: url("members.jpg");
+    background-image: url("/members.jpg");
     box-shadow: 0 0 100px 20px hsl(0, 0%, 100%);
     background-size: cover;
     aspect-ratio: 16 / 9;
