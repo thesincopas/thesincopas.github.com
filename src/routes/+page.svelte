@@ -32,7 +32,7 @@
   }
 
   h1 {
-    text-shadow: 1.5px 1.5px 0.1em rgba(0, 0, 0, 0.8);
+    text-shadow: 1.2px 1.2px 0 rgba(0, 0, 0, 0.8);
   }
 
   .jumbotron {
@@ -41,6 +41,11 @@
     background-size: cover;
     aspect-ratio: 16 / 9;
     width: 100%;
+    text-shadow:
+      1.2px 1.2px 5px rgba(0, 0, 0, 0.8),
+      1.2px -1.2px 5px rgba(0, 0, 0, 0.8),
+      -1.2px 1.2px 5px rgba(0, 0, 0, 0.8),
+      -1.2px -1.2px 5px rgba(0, 0, 0, 0.8);
     @media (min-width: 1024px) {
       border: 0.5em solid rgba(255, 255, 255, 0.25);
       border-radius: 1em;
