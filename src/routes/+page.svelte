@@ -16,6 +16,8 @@
     <div>Noah Smith • Reeds</div>
     <div>Niwako Sugimura • Violin</div>
     <div>Jesse Zhao • Keys</div>
+
+    <img class="mt-4 rounded-xl" src="/qr-code.png" alt="qr-code" />
   </div>
 
   <div class="lg:rounded-xl lg:border">
