@@ -28,8 +28,8 @@
     <div class="flex flex-col items-center gap-4 lg:py-10">
       <h1 class="text-center text-4xl">Tango and Other Tangents</h1>
       <div class="text-center text-xl">
-        <h2>March 8, 2025</h2>
-        <h2>5:00pm</h2>
+        <h2>Seattle, WA</h2>
+        <h2>March 8, 2025 • 5:00pm</h2>
       </div>
       <Link href="https://forms.gle/P128FBTqCGfamZta8">
         <MessageSquareReply />
