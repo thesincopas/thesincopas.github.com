@@ -1,4 +1,7 @@
 <script>
+  import { MessageSquareReply } from "lucide-svelte";
+  import Link from "./link.svelte";
+  import Share from "./share.svelte";
   import Song from "./song.svelte";
 </script>
 
@@ -7,7 +10,9 @@
     <div
       class="mt-auto w-full bg-slate-600/20 py-2 text-center backdrop-blur lg:rounded-2xl"
     >
-      <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl">The Síncopas</h1>
+      <h1 class="text-4xl font-thin sm:text-5xl md:text-6xl lg:text-7xl">
+        The Síncopas
+      </h1>
     </div>
   </div>
 
@@ -16,8 +21,7 @@
     <div>Noah Smith • Reeds</div>
     <div>Niwako Sugimura • Violin</div>
     <div>Jesse Zhao • Keys</div>
-
-    <img class="mt-4 rounded-xl" src="/qr-code.png" alt="qr-code" />
+    <Share />
   </div>
 
   <div class="lg:rounded-xl lg:border">
@@ -27,13 +31,10 @@
         <h2>March 8, 2025</h2>
         <h2>5:00pm</h2>
       </div>
-      <a
-        class="my-4 rounded border bg-sky-700 px-4 py-2 text-2xl transition-all hover:bg-sky-600 active:scale-95"
-        href="https://forms.gle/P128FBTqCGfamZta8"
-      >
+      <Link href="https://forms.gle/P128FBTqCGfamZta8">
+        <MessageSquareReply />
         RSVP
-      </a>
-
+      </Link>
       <h1 class="text-xl">Program</h1>
       <div class="flex flex-wrap place-content-center">
         <div
