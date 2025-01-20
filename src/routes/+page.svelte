@@ -23,7 +23,7 @@
         <h2>5:00pm</h2>
       </div>
       <a
-        class="my-4 rounded border bg-slate-700 px-4 py-2 text-2xl"
+        class="my-4 rounded border bg-sky-700 px-4 py-2 text-2xl transition-all hover:bg-sky-600 active:scale-95"
         href="https://forms.gle/P128FBTqCGfamZta8"
       >
         RSVP
