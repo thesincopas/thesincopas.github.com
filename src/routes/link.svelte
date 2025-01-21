@@ -1,16 +1,21 @@
 <script lang="ts">
+  import { cn } from "$lib/utils";
   import type { Snippet } from "svelte";
+  import type { HTMLAnchorAttributes } from "svelte/elements";
 
-  type Props = {
-    href: string;
+  type Props = HTMLAnchorAttributes & {
     children: Snippet;
+    class?: string;
   };
-  const { href, children }: Props = $props();
+  const { children, class: className, ...anchorProps }: Props = $props();
 </script>
 
 <a
-  class="my-4 flex items-center gap-2 rounded border bg-sky-700 px-4 py-2 text-2xl transition-all hover:bg-sky-600 active:scale-95"
-  {href}
+  class={cn(
+    "flex items-center gap-2 rounded border bg-sky-700 px-4 py-2 transition-all hover:bg-sky-600 active:scale-95",
+    className,
+  )}
+  {...anchorProps}
 >
   {@render children()}
 </a>
