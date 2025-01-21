@@ -1,16 +1,16 @@
 <script lang="ts">
+  import type { Snippet } from "svelte";
+
   type Props = {
     title: string;
-    items: string[];
+    children: Snippet;
   };
-  const { title, items }: Props = $props();
+  const { title, children }: Props = $props();
 </script>
 
 <div>
   <div class="text-lg">{title}</div>
-  <div class="ml-6">
-    {#each items as item}
-      <div class="text-sm">{item}</div>
-    {/each}
+  <div class="ml-6 text-sm">
+    {@render children()}
   </div>
 </div>
