@@ -72,14 +72,25 @@
           <Song title="Shusheta" items={["Angel D'Agostino (1945)", "Tango"]} />
           <Song
             title="Istanbul (Not Constantinople)"
-            items={["They Might Be Giants (1990)", "Pop"]}
+            items={[
+              "Jimmy Kennedy, Nat Simon (1953)",
+              "They Might Be Giants (1990)",
+              "Pop",
+            ]}
           />
           <h1 class="text-center">Intermission</h1>
         </div>
         <div
-          class="m-4 flex w-80 min-w-80 max-w-80 flex-1 flex-col gap-4 rounded-lg border p-4"
+          class="w- m-4 flex min-w-80 max-w-80 flex-1 flex-col gap-4 rounded-lg border p-4"
         >
-          <Song title="Happy Nign" items={["Traditional", "Klezmer"]} />
+          <Song
+            title="Bulgar (Freylakhs) No. 12"
+            items={[
+              "Sam Ash and his Club Society Orchestra",
+              "Jack Kammen and William Scher (1934)",
+              "Klezmer",
+            ]}
+          />
           <Song title="Mil Pasos" items={["Soha (2014)", "Milonga"]} />
           <Song
             title="Tigre Viejo"
@@ -92,7 +103,11 @@
           <Song title="Humillacion" items={["Rudolfo Biagi (1941)", "Tango"]} />
           <Song
             title="Quejas de Bandoneon"
-            items={["Aníbal Troilo (1974)", "Tango"]}
+            items={[
+              "Juan de Dios Filiberto (1918)",
+              "Aníbal Troilo (1944)",
+              "Tango",
+            ]}
           />
           <Song
             title="Tengo Mil Novias"
@@ -100,7 +115,7 @@
           />
           <Song
             title="Libertango"
-            items={["Astor Piazzolla (1990)", "Tango"]}
+            items={["Astor Piazzolla (1974)", "Tango"]}
           />
         </div>
       </div>
