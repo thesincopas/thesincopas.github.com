@@ -1,5 +1,5 @@
 <script>
-  import { MessageSquareReply } from "lucide-svelte";
+  import { CalendarPlus, MessageSquareReply } from "lucide-svelte";
   import Link from "./link.svelte";
   import Program from "./program.svelte";
   import Share from "./share.svelte";
@@ -31,10 +31,19 @@
         <h2>Seattle, WA</h2>
         <h2>March 8, 2025 • 5:00pm</h2>
       </div>
-      <Link href="https://forms.gle/P128FBTqCGfamZta8">
-        <MessageSquareReply />
-        RSVP
-      </Link>
+      <div class="my-2 flex gap-2">
+        <Link href="https://forms.gle/P128FBTqCGfamZta8">
+          <MessageSquareReply size={16} />
+          RSVP
+        </Link>
+        <Link
+          target="_blank"
+          href="https://calendar.google.com/calendar/u/0/r/eventedit?text=Tango+and+Other+Tangents+with+The+Síncopas&details=https://thesincopas.com&dates=20250308T170000/20250308T200000&ctz=America/Los_Angeles"
+        >
+          <CalendarPlus size={16} />
+          Add to Google Calendar
+        </Link>
+      </div>
       <Program />
     </div>
   </div>

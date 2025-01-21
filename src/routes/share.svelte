@@ -1,17 +1,15 @@
 <script lang="ts">
   import { Share } from "lucide-svelte";
   import { slide } from "svelte/transition";
+  import Button from "./button.svelte";
 
   let open = $state(false);
 </script>
 
-<button
-  class="my-4 flex items-center gap-2 rounded border bg-sky-700 px-4 py-2 text-2xl transition-all hover:bg-sky-600 active:scale-95"
-  onclick={() => (open = !open)}
->
-  <Share />
+<Button class="my-2" onclick={() => (open = !open)}>
+  <Share size={16} />
   Share
-</button>
+</Button>
 
 {#if open}
   <img
