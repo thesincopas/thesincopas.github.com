@@ -9,11 +9,14 @@
     <link rel="icon" href="favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap"
-    />
-    <link rel="stylesheet" href="style.css" />
+    <link id="stylesheet" rel="stylesheet" href="style.css" />
+    <script>
+      const style = new URLSearchParams(location.search).get("style") ?? "";
+      if (/^[a-z]+$/.test(style)) {
+        document.getElementById("stylesheet").remove();
+        document.write(`<link rel="stylesheet" href="styles/${style}.css" />`);
+      }
+    </script>
   </head>
   <body>
     <header class="hero">
@@ -50,8 +53,8 @@
         <h2>Next show</h2>
         <article class="show-card">
           <p class="date">
-            <span class="weekday">Sat</span>
-            <span class="month">Mar</span>
+            <span class="weekday">Saturday</span>
+            <span class="month">March</span>
             <span class="day">6</span>
             <span class="year">2027</span>
           </p>
@@ -65,7 +68,7 @@
             </address>
             <div class="actions">
               <a
-                class="button"
+                class="button primary"
                 target="_blank"
                 href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=The+S%C3%ADncopas&amp;dates=20270306T193000/20270306T213000&amp;ctz=America/Los_Angeles&amp;location=Music+Center+of+the+Northwest,+901+N.+96th+Street,+Seattle,+WA+98103&amp;details=https://thesincopas.com"
               >
@@ -88,9 +91,9 @@
       <section id="band" class="band">
         <h2>The band</h2>
         <ul class="members">
-          <li><strong>Shad Sharma</strong> Guitar &amp; Vocals</li>
-          <li><strong>Noah Smith</strong> Reeds</li>
-          <li><strong>Niwako Sugimura</strong> Violin</li>
+          <li><strong>Shad Sharma</strong> <span>Guitar &amp; Vocals</span></li>
+          <li><strong>Noah Smith</strong> <span>Reeds</span></li>
+          <li><strong>Niwako Sugimura</strong> <span>Violin</span></li>
         </ul>
       </section>
 
@@ -105,7 +108,7 @@
               Watch the whole show
             </a>
           </header>
-          <figure class="polaroid">
+          <figure class="photo">
             <img src="members.jpg" alt="The Síncopas, smiling in a concert hall" width="1920" height="1080" />
             <figcaption>The 2025 lineup</figcaption>
           </figure>
