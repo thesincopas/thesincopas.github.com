@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Share } from "lucide-svelte";
+  import { Share } from "@lucide/svelte";
   import { slide } from "svelte/transition";
   import Button from "./button.svelte";
 

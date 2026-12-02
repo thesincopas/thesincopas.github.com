@@ -1,5 +1,5 @@
 <script>
-  import { CalendarPlus, MessageSquareReply } from "lucide-svelte";
+  import { CalendarPlus, MessageSquareReply } from "@lucide/svelte";
   import Link from "./link.svelte";
   import Program from "./program.svelte";
   import Share from "./share.svelte";
@@ -8,7 +8,7 @@
 <div class="lg:mx-auto lg:w-[1024px] lg:p-10">
   <div class="jumbotron flex flex-col items-center">
     <div
-      class="mt-auto w-full bg-slate-600/20 py-2 text-center backdrop-blur lg:rounded-2xl"
+      class="mt-auto w-full bg-slate-600/20 py-2 text-center backdrop-blur-sm lg:rounded-2xl"
     >
       <h1 class="text-4xl font-thin sm:text-5xl md:text-6xl lg:text-7xl">
         The Síncopas
