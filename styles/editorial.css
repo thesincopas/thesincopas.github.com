@@ -313,6 +313,11 @@ h2 {
   padding-block: 5rem;
 }
 
+.portrait {
+  margin-bottom: 2.5rem;
+  border-radius: 0.5rem;
+}
+
 .members {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));

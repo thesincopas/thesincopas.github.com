@@ -275,6 +275,12 @@ h2 {
   border-block: 1px solid var(--line);
 }
 
+.portrait {
+  max-width: min(100%, 48rem);
+  margin: 0 auto 3rem;
+  border-radius: 1rem;
+}
+
 .members {
   display: flex;
   flex-wrap: wrap;
