@@ -46,7 +46,9 @@
   box-sizing: border-box;
 }
 
+/* Clipping on html keeps body's clip on body, where it trims the tilted marquee, instead of on the viewport, which iOS lets you scroll past. */
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
 }
 
