@@ -374,6 +374,15 @@ section {
   border-block: var(--outline);
 }
 
+.portrait {
+  max-width: min(100%, 40rem);
+  margin: 0 auto 2.5rem;
+  border: var(--outline);
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow);
+  rotate: -1deg;
+}
+
 .members {
   display: flex;
   flex-wrap: wrap;
