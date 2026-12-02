@@ -4,8 +4,6 @@ This is The Síncopas homepage source code. It is deployed to https://thesincopa
 
 ## Developing
 
-Clone the repo and start the dev server:
+The site is plain HTML and CSS with no build step. Open `index.html` in a browser to preview it.
 
-```bash
-pnpm run dev
-```
+GitHub Pages publishes the `main` branch as-is.
