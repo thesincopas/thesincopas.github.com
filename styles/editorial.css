@@ -1,15 +1,43 @@
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Inter:opsz,wght@14..32,400..700&display=swap");
 
 :root {
-  color-scheme: only light;
-  --paper: #f6f1ea;
-  --ink: #1c1714;
+  color-scheme: light dark;
+  --bg: #f6f1ea;
+  --text: #1c1714;
   --muted: #4d4540;
-  --red: #b3122b;
+  --accent: #b3122b;
+  --fill: #b3122b;
   --line: #d8cfc5;
+  --band: #1c1714;
+  --band-text: #f6f1ea;
+  --band-muted: #d9cfc4;
+  --band-line: #4d4540;
+  --tango: var(--accent);
+  --vals: #0f766e;
+  --milonga: #d97706;
+  --pop: #db2777;
+  --klezmer: #6d28d9;
   --display: "Bricolage Grotesque", system-ui, sans-serif;
   --body: "Inter", system-ui, sans-serif;
   --width: 72rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a1512;
+    --text: #f3ece4;
+    --muted: #c4b8ac;
+    --accent: #ff7f8a;
+    --line: #3e342e;
+    --band: #2b231e;
+    --band-text: #f3ece4;
+    --band-muted: #d0c5b9;
+    --band-line: #4e423a;
+    --vals: #5fd4c4;
+    --milonga: #f5c25b;
+    --pop: #f59ad0;
+    --klezmer: #b8a3ff;
+  }
 }
 
 *,
@@ -24,8 +52,8 @@ html {
 
 body {
   margin: 0;
-  background: var(--paper);
-  color: var(--ink);
+  background: var(--bg);
+  color: var(--text);
   font-family: var(--body);
   font-size: 1.125rem;
   line-height: 1.6;
@@ -69,7 +97,7 @@ h2 {
   align-items: center;
   gap: 1rem;
   margin-bottom: 2.5rem;
-  color: var(--red);
+  color: var(--accent);
   font-size: 0.95rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -89,9 +117,9 @@ h2 {
   gap: 0.6rem;
   min-height: 3rem;
   padding: 0 1.4rem;
-  border: 2px solid var(--ink);
+  border: 2px solid var(--text);
   border-radius: 999px;
-  color: var(--ink);
+  color: var(--text);
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
@@ -100,18 +128,19 @@ h2 {
     color 150ms;
 
   &:hover {
-    background: var(--ink);
-    color: var(--paper);
+    background: var(--text);
+    color: var(--bg);
   }
 
   &.primary {
-    border-color: var(--red);
-    background: var(--red);
+    border-color: var(--fill);
+    background: var(--fill);
     color: white;
 
     &:hover {
-      border-color: var(--ink);
-      background: var(--ink);
+      border-color: var(--text);
+      background: var(--text);
+      color: var(--bg);
     }
   }
 }
@@ -131,7 +160,7 @@ h2 {
       text-decoration: none;
 
       &:hover {
-        color: var(--red);
+        color: var(--accent);
       }
     }
   }
@@ -162,7 +191,7 @@ h2 {
     }
 
     .accent {
-      color: var(--red);
+      color: var(--accent);
     }
   }
 
@@ -182,31 +211,34 @@ h2 {
 
 .next-show {
   padding-block: 5rem;
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--band);
+  color: var(--band-text);
 
   h2 {
-    color: var(--paper);
+    color: var(--band-text);
 
     &::after {
-      background: #4d4540;
+      background: var(--band-line);
     }
   }
 
   .button {
-    border-color: var(--paper);
-    color: var(--paper);
+    border-color: var(--band-text);
+    color: var(--band-text);
 
     &:hover {
-      background: var(--paper);
-      color: var(--ink);
+      background: var(--band-text);
+      color: var(--band);
     }
 
     &.primary {
-      border-color: var(--red);
+      border-color: var(--fill);
+      color: white;
 
       &:hover {
-        border-color: var(--paper);
+        border-color: var(--band-text);
+        background: var(--band-text);
+        color: var(--band);
       }
     }
   }
@@ -230,7 +262,7 @@ h2 {
 
   .weekday {
     grid-column: span 2;
-    color: #d9cfc4;
+    color: var(--band-muted);
     font-size: 1.5rem;
     font-weight: 500;
   }
@@ -248,7 +280,7 @@ h2 {
   .year {
     font-size: 1.5rem;
     font-weight: 500;
-    color: #d9cfc4;
+    color: var(--band-muted);
     align-self: start;
   }
 
@@ -260,7 +292,7 @@ h2 {
   }
 
   .tba {
-    color: #d9cfc4;
+    color: var(--band-muted);
     font-style: italic;
   }
 
@@ -296,7 +328,7 @@ h2 {
     display: flex;
     flex-direction: column;
     padding-top: 1rem;
-    border-top: 3px solid var(--ink);
+    border-top: 3px solid var(--text);
   }
 
   strong {
@@ -378,7 +410,7 @@ h2 {
     text-decoration: none;
 
     &:hover strong {
-      color: var(--red);
+      color: var(--accent);
       text-decoration: underline;
     }
   }
@@ -420,23 +452,23 @@ h2 {
   }
 
   &.tango {
-    --dot: var(--red);
+    --dot: var(--tango);
   }
 
   &.vals {
-    --dot: #0f766e;
+    --dot: var(--vals);
   }
 
   &.milonga {
-    --dot: #d97706;
+    --dot: var(--milonga);
   }
 
   &.pop {
-    --dot: #db2777;
+    --dot: var(--pop);
   }
 
   &.klezmer {
-    --dot: #6d28d9;
+    --dot: var(--klezmer);
   }
 }
 

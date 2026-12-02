@@ -1,14 +1,35 @@
 @import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:opsz,wght@14..32,400..700&display=swap");
 
 :root {
-  color-scheme: only light;
-  --white: #ffffff;
-  --black: #111111;
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #111111;
   --muted: #444444;
+  --accent: #c8102e;
   --red: #c8102e;
+  --footer: #111111;
+  --tango: var(--accent);
+  --vals: #0f766e;
+  --milonga: #d97706;
+  --pop: #db2777;
+  --klezmer: #6d28d9;
   --display: "Archivo", system-ui, sans-serif;
   --body: "Inter", system-ui, sans-serif;
   --width: 76rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111111;
+    --text: #f4f4f4;
+    --muted: #c2c2c2;
+    --accent: #ff5c6c;
+    --footer: #000000;
+    --vals: #5fd4c4;
+    --milonga: #f5c25b;
+    --pop: #f59ad0;
+    --klezmer: #b8a3ff;
+  }
 }
 
 *,
@@ -23,8 +44,8 @@ html {
 
 body {
   margin: 0;
-  background: var(--white);
-  color: var(--black);
+  background: var(--bg);
+  color: var(--text);
   font-family: var(--body);
   font-size: 1.125rem;
   line-height: 1.6;
@@ -70,7 +91,7 @@ h2 {
   gap: 1.25rem;
   margin-bottom: 3rem;
   padding-top: 1rem;
-  border-top: 4px solid var(--black);
+  border-top: 4px solid var(--text);
   font-family: var(--display);
   font-size: clamp(2rem, 5vw, 3.25rem);
   font-stretch: 112%;
@@ -81,7 +102,7 @@ h2 {
 
   &::before {
     content: counter(section, decimal-leading-zero);
-    color: var(--red);
+    color: var(--accent);
   }
 }
 
@@ -91,9 +112,9 @@ h2 {
   gap: 0.6rem;
   min-height: 3.25rem;
   padding: 0 1.5rem;
-  border: 2px solid var(--black);
-  background: var(--white);
-  color: var(--black);
+  border: 2px solid var(--text);
+  background: var(--bg);
+  color: var(--text);
   font-weight: 700;
   text-decoration: none;
   cursor: pointer;
@@ -102,17 +123,18 @@ h2 {
     color 120ms;
 
   &:hover {
-    background: var(--black);
-    color: var(--white);
+    background: var(--text);
+    color: var(--bg);
   }
 
   &.primary {
-    background: var(--black);
-    color: var(--white);
+    background: var(--text);
+    color: var(--bg);
 
     &:hover {
       border-color: var(--red);
       background: var(--red);
+      color: white;
     }
   }
 }
@@ -120,7 +142,7 @@ h2 {
 .hero {
   padding-block: 1.5rem 4rem;
   background: var(--red);
-  color: var(--white);
+  color: white;
 
   nav {
     display: flex;
@@ -196,7 +218,7 @@ h2 {
   .weekday {
     flex-basis: 100%;
     margin-bottom: 0.5rem;
-    color: var(--red);
+    color: var(--accent);
     font-size: 1.5rem;
     font-stretch: 112%;
   }
@@ -207,7 +229,7 @@ h2 {
   }
 
   .day {
-    color: var(--red);
+    color: var(--accent);
   }
 
   .year {
@@ -221,7 +243,7 @@ h2 {
     flex-direction: column;
     gap: 1rem;
     padding-left: 1.5rem;
-    border-left: 4px solid var(--black);
+    border-left: 4px solid var(--text);
   }
 
   .tba {
@@ -261,7 +283,7 @@ h2 {
     align-items: baseline;
     gap: 0.25rem 2rem;
     padding-block: 1rem;
-    border-bottom: 2px solid var(--black);
+    border-bottom: 2px solid var(--text);
   }
 
   strong {
@@ -339,11 +361,11 @@ h2 {
     gap: 0.25rem;
     height: 100%;
     padding-top: 1rem;
-    border-top: 2px solid var(--black);
+    border-top: 2px solid var(--text);
     text-decoration: none;
 
     &:hover strong {
-      color: var(--red);
+      color: var(--accent);
     }
   }
 
@@ -371,7 +393,7 @@ h2 {
   align-items: center;
   gap: 0.5rem;
   margin-top: 0.25rem;
-  color: var(--black);
+  color: var(--text);
   font-size: 0.95rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -385,23 +407,23 @@ h2 {
   }
 
   &.tango {
-    --dot: var(--red);
+    --dot: var(--tango);
   }
 
   &.vals {
-    --dot: #0f766e;
+    --dot: var(--vals);
   }
 
   &.milonga {
-    --dot: #d97706;
+    --dot: var(--milonga);
   }
 
   &.pop {
-    --dot: #db2777;
+    --dot: var(--pop);
   }
 
   &.klezmer {
-    --dot: #6d28d9;
+    --dot: var(--klezmer);
   }
 }
 
@@ -412,18 +434,18 @@ footer {
   justify-content: space-between;
   gap: 1.5rem;
   padding: 2.5rem max(1.5rem, (100% - var(--width)) / 2);
-  background: var(--black);
-  color: var(--white);
+  background: var(--footer);
+  color: white;
   font-weight: 600;
 
   .button {
-    border-color: var(--white);
-    background: var(--black);
-    color: var(--white);
+    border-color: white;
+    background: var(--footer);
+    color: white;
 
     &:hover {
-      background: var(--white);
-      color: var(--black);
+      background: white;
+      color: var(--footer);
     }
   }
 }
