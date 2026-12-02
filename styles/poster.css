@@ -185,14 +185,6 @@ h2 {
       translate: 0 -0.12em;
     }
   }
-
-  .tagline {
-    margin-top: 2rem;
-    font-family: var(--display);
-    font-size: clamp(1.4rem, 3vw, 2rem);
-    font-stretch: 112%;
-    font-weight: 700;
-  }
 }
 
 .next-show {
